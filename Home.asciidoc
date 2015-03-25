@@ -5,6 +5,9 @@ This page lists documents for testing, such as requirements, test conditions, de
  * link:Web-UI-Taxonomy[Web UI Taxonomy]
  * link:Widget-Events[Widget Events]
 
+== User
+ * link:User-Modeling[User Modeling]
+
 == Request For Enhancement (RFE)
  * link:JBoss-EAP-6.1.0-Support[JBoss EAP 6.1.0 Support]
  * link:Messages-Review[Messages Review]
